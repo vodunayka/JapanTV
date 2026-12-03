@@ -10,6 +10,11 @@
     "group-title": "Japan"
   },
   {
+    "channel-name": "CNNj",
+    "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
+    "group-title": "Japan"
+  },
+  {
     "channel-name": "Disney Channel",
     "url": "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
     "group-title": "Japan"
@@ -41,7 +46,7 @@
   },
   {
     "channel-name": "NHK World-Japan",
-    "url": "https://fta.ektv.in/live/417/master.m3u8",
+    "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
     "group-title": "Japan"
   },
   {
