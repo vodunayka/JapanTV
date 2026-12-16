@@ -1,22 +1,7 @@
 [
   {
-    "channel-name": "Cartoon Network",
-    "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
-    "group-title": "Japan"
-  },
-  {
     "channel-name": "CGNTV Japan",
     "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
-    "group-title": "Japan"
-  },
-  {
-    "channel-name": "CNNj",
-    "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
-    "group-title": "Japan"
-  },
-  {
-    "channel-name": "Disney Channel",
-    "url": "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
     "group-title": "Japan"
   },
   {
@@ -27,11 +12,6 @@
   {
     "channel-name": "GSTV",
     "url": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
-    "group-title": "Japan"
-  },
-  {
-    "channel-name": "MTV",
-    "url": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
     "group-title": "Japan"
   },
   {
