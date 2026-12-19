@@ -1,5 +1,10 @@
 [
   {
+    "channel-name": "CGNTV Japan",
+    "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
+    "group-title": "Japan"
+  },
+  {
     "channel-name": "Fuji TV",
     "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
     "group-title": "Japan"
